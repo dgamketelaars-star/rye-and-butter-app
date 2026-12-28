@@ -2,7 +2,7 @@
 
 A mobile-first ordering interface for a neighbourhood bakery: browse today's menu by category, search, build a basket and order ahead for pickup. It's a portfolio project; the bakery is fictional.
 
-**Live demo:** https://bakery1demo.netlify.app/ (best viewed on a phone or in a narrow window)
+**Live demo:** https://dgamketelaars-star.github.io/rye-and-butter-app/ (best viewed on a phone or in a narrow window)
 
 ## What's in it
 
@@ -19,11 +19,11 @@ React 18 · TypeScript · Vite · Tailwind CSS · Radix Dialog · lucide icons
 
 ```bash
 npm install
-npm run dev      # http://localhost:8080/
+npm run dev      # http://localhost:8080/rye-and-butter-app/
 npm run build    # production build in dist/
 ```
 
-Deployed on Netlify from `main`.
+Every push to `main` builds and publishes the site to GitHub Pages through `.github/workflows/deploy.yml`.
 
 ## Note
 
